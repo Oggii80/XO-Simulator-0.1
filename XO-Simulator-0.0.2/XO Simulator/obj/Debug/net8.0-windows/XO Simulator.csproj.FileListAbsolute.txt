@@ -1,0 +1,17 @@
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\bin\Debug\net8.0-windows\XO Simulator.exe
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\bin\Debug\net8.0-windows\XO Simulator.deps.json
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\bin\Debug\net8.0-windows\XO Simulator.runtimeconfig.json
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\bin\Debug\net8.0-windows\XO Simulator.dll
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\bin\Debug\net8.0-windows\XO Simulator.pdb
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO_Simulator.Form1.resources
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.csproj.GenerateResource.cache
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.AssemblyInfoInputs.cache
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.AssemblyInfo.cs
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.csproj.CoreCompileInputs.cache
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.dll
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\refint\XO Simulator.dll
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.pdb
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.genruntimeconfig.cache
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\ref\XO Simulator.dll
+C:\Users\Oggii80\Desktop\School Shit\XO-Simulator-0.0.2\XO-Simulator-0.0.2\XO Simulator\obj\Debug\net8.0-windows\XO Simulator.sourcelink.json
